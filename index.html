@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<title>Contador de Palavras</title>
+<link rel="stylesheet" href="css/style.css">
+<script>
+function contarPalavras(){
+    let texto = document.getElementById("texto").value;
+    let palavras = texto.trim().split(/\s+/);
+    if(texto === ""){
+        alert("Você não escreveu nada!");
+    }else{
+        alert("Você escreveu " + palavras.length + " palavras.");
+    }
+}
+</script>
+</head>
+<body>
+<div class="container">
+<h1>Escreva algo: </h1>
+<textarea id="texto" placeholder="Digite"></textarea>
+<br>
+<button onclick="contarPalavras()">OK</button>
+<p class="assinatura">Feito por Kamila Sayuri</p>
+</div>
+</body>
+</html>
